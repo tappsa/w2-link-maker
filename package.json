@@ -1,0 +1,10 @@
+{
+  "name": "w2-link-maker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "W2 Link Maker — self-hosted backend for the Link Maker / Menu Maker phone apps",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
